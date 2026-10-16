@@ -1,0 +1,124 @@
+{
+ "sets": [
+  "sheffield_fold0"
+ ],
+ "thresholds": {
+  "committed": {
+   "model_f": 3.459378480911255,
+   "rms": -2.9320263862609863,
+   "logreg": 5.496930721763351
+  },
+  "rescore": {
+   "model_f": 3.459378480911255,
+   "rms": -2.9320263862609863,
+   "logreg": 5.496930721763382
+  }
+ },
+ "rms_sign": {
+  "committed": 1.0,
+  "rescore": 1.0
+ },
+ "json": {
+  "numeric_leaves": 163,
+  "exact": 141,
+  "max_abs_diff": 1.0,
+  "largest_diffs": [
+   [
+    1.0,
+    "sheffield_fold0.methods.model_f.logit0.confusion.fn",
+    340,
+    339
+   ],
+   [
+    1.0,
+    "sheffield_fold0.methods.model_f.logit0.confusion.tp",
+    5285,
+    5286
+   ],
+   [
+    1.0,
+    "sheffield_fold0.methods.model_f.val_youden.confusion.fn",
+    1846,
+    1845
+   ],
+   [
+    1.0,
+    "sheffield_fold0.methods.model_f.val_youden.confusion.tp",
+    3779,
+    3780
+   ],
+   [
+    0.0004166666666667318,
+    "sheffield_fold0.methods.model_f.logit0.ci95.detection_rate[0]",
+    0.8583333333333333,
+    0.85875
+   ],
+   [
+    0.0002083333333333659,
+    "sheffield_fold0.methods.model_f.logit0.ci95.balanced_accuracy[0]",
+    0.46249999999999997,
+    0.46270833333333333
+   ],
+   [
+    0.00019891219891221557,
+    "sheffield_fold0.methods.model_f.logit0.ci95.auroc[1]",
+    0.763533177933178,
+    0.7633342657342658
+   ],
+   [
+    0.00019891219891221557,
+    "sheffield_fold0.methods.model_f.val_youden.ci95.auroc[1]",
+    0.763533177933178,
+    0.7633342657342658
+   ],
+   [
+    0.0001777777777778322,
+    "sheffield_fold0.methods.model_f.val_youden.detection_rate",
+    0.6718222222222222,
+    0.672
+   ],
+   [
+    0.0001777777777777212,
+    "sheffield_fold0.methods.model_f.logit0.detection_rate",
+    0.9395555555555556,
+    0.9397333333333333
+   ],
+   [
+    0.00017504273504276302,
+    "sheffield_fold0.breakdowns.model_f.distance/pos0.auroc",
+    0.6272492307692308,
+    0.627074188034188
+   ],
+   [
+    9.919088319088054e-05,
+    "sheffield_fold0.methods.model_f.logit0.auroc",
+    0.5838174814814815,
+    0.5837182905982906
+   ]
+  ]
+ },
+ "scores": {
+  "sheffield_fold0__y_identical": true,
+  "sheffield_fold0__group_identical": true,
+  "sheffield_fold0__stream_identical": true,
+  "sheffield_fold0__meta_identical": true,
+  "sheffield_fold0__model_f": {
+   "n": 6600,
+   "max_abs_diff": 0.003104202449321747,
+   "exact_fraction": 0.00045454545454545455,
+   "pearson_r": 0.9999999123926884
+  },
+  "sheffield_fold0__rms": {
+   "n": 6600,
+   "max_abs_diff": 0.0,
+   "exact_fraction": 1.0,
+   "pearson_r": 1.0
+  },
+  "sheffield_fold0__logreg": {
+   "n": 6600,
+   "max_abs_diff": 0.0,
+   "exact_fraction": 1.0,
+   "pearson_r": 1.0
+  }
+ }
+}

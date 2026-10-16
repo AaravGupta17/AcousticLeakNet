@@ -1,0 +1,3 @@
+# Reproduction evidence is stored byte-for-byte (no line-ending conversion), so SHA-256 hashes
+# recorded in manifests stay valid on every checkout.
+* -text

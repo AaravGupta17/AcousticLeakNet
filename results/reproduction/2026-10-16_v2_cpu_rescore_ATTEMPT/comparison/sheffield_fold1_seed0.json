@@ -1,0 +1,118 @@
+{
+ "sets": [
+  "sheffield_fold1"
+ ],
+ "thresholds": {
+  "committed": {
+   "model_f": 3.6685874462127686,
+   "rms": -3.4489800930023193,
+   "logreg": -3.696918564264431
+  },
+  "rescore": {
+   "model_f": 3.6685874462127686,
+   "rms": -3.4489800930023193,
+   "logreg": -3.696918564264436
+  }
+ },
+ "rms_sign": {
+  "committed": 1.0,
+  "rescore": 1.0
+ },
+ "json": {
+  "numeric_leaves": 163,
+  "exact": 151,
+  "max_abs_diff": 7.623931623923497e-05,
+  "largest_diffs": [
+   [
+    7.623931623923497e-05,
+    "sheffield_fold1.breakdowns.model_f.distance/pos1_10.auroc",
+    0.8096705413105413,
+    0.809594301994302
+   ],
+   [
+    5.310541310543648e-05,
+    "sheffield_fold1.methods.model_f.logit0.auroc",
+    0.7594885470085471,
+    0.7594354415954416
+   ],
+   [
+    5.310541310543648e-05,
+    "sheffield_fold1.methods.model_f.val_youden.auroc",
+    0.7594885470085471,
+    0.7594354415954416
+   ],
+   [
+    5.180802103865734e-05,
+    "sheffield_fold1.methods.model_f.logit0.ci95.auroc[1]",
+    0.7958690335305719,
+    0.7958172255095333
+   ],
+   [
+    5.180802103865734e-05,
+    "sheffield_fold1.methods.model_f.val_youden.ci95.auroc[1]",
+    0.7958690335305719,
+    0.7958172255095333
+   ],
+   [
+    3.974358974367931e-05,
+    "sheffield_fold1.methods.model_f.logit0.ci95.auroc[0]",
+    0.7389897435897437,
+    0.73895
+   ],
+   [
+    3.974358974367931e-05,
+    "sheffield_fold1.methods.model_f.val_youden.ci95.auroc[0]",
+    0.7389897435897437,
+    0.73895
+   ],
+   [
+    2.2308264959969293e-05,
+    "sheffield_fold1.methods.model_f.logit0.auprc",
+    0.94557188801043,
+    0.94554957974547
+   ],
+   [
+    2.2308264959969293e-05,
+    "sheffield_fold1.methods.model_f.val_youden.auprc",
+    0.94557188801043,
+    0.94554957974547
+   ],
+   [
+    7.977207977294398e-06,
+    "sheffield_fold1.breakdowns.model_f.distance/pos15plus.auroc",
+    0.6682988603988604,
+    0.6682908831908831
+   ],
+   [
+    2.2792022790207866e-06,
+    "sheffield_fold1.breakdowns.model_f.distance/pos0.auroc",
+    0.6224273504273503,
+    0.6224250712250713
+   ]
+  ]
+ },
+ "scores": {
+  "sheffield_fold1__y_identical": true,
+  "sheffield_fold1__group_identical": true,
+  "sheffield_fold1__stream_identical": true,
+  "sheffield_fold1__meta_identical": true,
+  "sheffield_fold1__model_f": {
+   "n": 7725,
+   "max_abs_diff": 0.0020749270915985107,
+   "exact_fraction": 0.0022006472491909383,
+   "pearson_r": 0.9999999939795433
+  },
+  "sheffield_fold1__rms": {
+   "n": 7725,
+   "max_abs_diff": 0.0,
+   "exact_fraction": 1.0,
+   "pearson_r": 1.0
+  },
+  "sheffield_fold1__logreg": {
+   "n": 7725,
+   "max_abs_diff": 0.0,
+   "exact_fraction": 1.0,
+   "pearson_r": 1.0
+  }
+ }
+}

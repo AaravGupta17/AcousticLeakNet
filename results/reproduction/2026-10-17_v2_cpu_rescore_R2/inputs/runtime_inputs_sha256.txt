@@ -1,0 +1,22 @@
+# SHA-256 of runtime inputs that are NOT in git (git-ignored) or are Git LFS objects.
+# Verify on the target machine before R0; do not substitute files with different hashes.
+
+## cache_xrig (git-ignored; built 4 Oct 2026 23:48 from the public Sheffield data; the 16 Oct input)
+2c80eecd1485115d78cf1156374093a08ed35532388373ae18cdf4b6b4a6fc3b  cache_xrig/sheffield.npz   (144,297,980 bytes; needed by R0, R1, R2, R3)
+a9f944003828771b7f83194163084508466502a3ac614871718dbcad00da0f55  cache_xrig/mendeley_acc.npz   (NOT needed; covers 20 of 40 groups, Looped only; do not use)
+
+## checkpoints (Git LFS; oid = SHA-256 of the file; all added in commit 224ca5d)
+bbc22e013f226ce38eea9860aa70c365ab249c2ac937642b6c87f89a7c7aa7ee  models/xrig_mendeley_acc_fold0_seed0.pt
+d6c95d7532b5cb891755d9e000f128307b724919d970461e734be70c4623eed6  models/xrig_mendeley_acc_fold1_seed0.pt
+70c0b30a861dd23a753f06b6b6a67559fc02426d2c7fa8cb9b3d47866361b38b  models/xrig_mendeley_acc_fold2_seed0.pt
+90f19cf36b80e290f0f170a19651b54d192755fa01481067589a5b9512529617  models/xrig_mendeley_acc_foldx_seed0.pt
+afd18629c834c54f7f7c229c46545dbbc047c394bccb92cee2953c8a61d18766  models/xrig_mendeley_acc_foldx_seed1.pt
+19d2e972d6287e9f31e8db55002b645e32bcabdca2bfd2d29587717fe4dfb71b  models/xrig_mendeley_acc_foldx_seed2.pt
+7d097bc92027fb20dee2cba2447b26347bfd78c13689fa434e7c03e3a37ec6ea  models/xrig_sheffield_fold0_seed0.pt
+3dca6021f903c6040d3e3527273ac05c45b60bdc17763166f9c42a0690903163  models/xrig_sheffield_fold1_seed0.pt
+7c25337328c4ac40fbd30d570a61a57829a0f2e6273454f7366b81cf022724de  models/xrig_sheffield_fold2_seed0.pt
+49af75c55c03bf45bad7ebaffd34a9bbe4844b4d9e2c4cc85d49b7c518693606  models/xrig_sheffield_foldx_seed0.pt
+79d3aa56efcbaacbfa6bf93947273d2315cb7034f88209be558bb751fe9cf173  models/xrig_sheffield_foldx_seed1.pt
+c654e97bc04563b9facf30cc32609a8f456638249b679def461e404e2dfee48d  models/xrig_sheffield_foldx_seed2.pt
+
+## raw hydrophone recordings (git-ignored; Mendeley testbed): see hydrophone_raw_sha256.txt (122 files; needed by R3 only)
