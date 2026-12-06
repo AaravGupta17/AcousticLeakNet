@@ -91,7 +91,7 @@ archive/          Superseded scratch scripts, kept for history only
 | Outdoor training base | Dongguan (Wang, Mei, Zhan & Chen, Zenodo doi:10.5281/zenodo.18631450, 2026, CC BY 4.0): 1 s leak / no-leak clips, ductile iron, PE, steel, PVC | `datasets/public/dongguan/` |
 | Calibrated plastic-pipe acoustics | Sheffield CID lab (Shekofteh, ORDA doi:10.15131/shef.data.32229270.v1, 2026, CC BY 4.0; *Sensors* 2026): 63 mm MDPE, calibrated accelerometers at 0–50 m from the leak, simultaneous sensor pairs | `datasets/public/sheffield/` |
 
-Download the three public datasets with `python scripts/download_public_data.py` (about 750 MB; RAR extraction uses the `tar` built into Windows 10/11).
+Download the whole `datasets/` folder (all of the above except `data/inp/`, 31.6 GB) from Zenodo, doi:10.5281/zenodo.24904955, with `python scripts/download_datasets.py`; see `datasets/README.md`. Or download just the three public datasets with `python scripts/download_public_data.py` (about 750 MB; RAR extraction uses the `tar` built into Windows 10/11).
 
 The Model C/D synthesiser uses the Mendeley **Branched no-leak hydrophone** recordings as
 background noise. Every experiment that tests on Mendeley data therefore treats Branched

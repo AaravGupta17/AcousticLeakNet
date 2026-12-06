@@ -1,5 +1,7 @@
-# Datasets
-/datasets/
+# Datasets (data is local only; README and checksum manifest are committed)
+/datasets/*
+!/datasets/README.md
+!/datasets/MANIFEST.csv
 
 # Cache directories (large generated .npy files)
 /cache/

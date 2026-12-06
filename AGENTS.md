@@ -17,6 +17,9 @@ research / science-fair project, so **evidence integrity matters more than resul
   (1–3 min, CPU, no data needed).
 - Large data is local only and git-ignored: `datasets/` (Mendeley Accelerometer/Hydrophone,
   EPANET `NetworkList` CSVs), `cache_c/`, `cache_d/`, etc. Checkpoints in `models/` are Git LFS.
+- Get `datasets/` with `python scripts/download_datasets.py` (Zenodo 10.5281/zenodo.24904955, 31.6 GB).
+  `datasets/MANIFEST.csv` holds every file's SHA-256; regenerate it with
+  `scripts/make_dataset_manifest.py` if the data changes (and re-upload to Zenodo).
 
 ## Layout
 
